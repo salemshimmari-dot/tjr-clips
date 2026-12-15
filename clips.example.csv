@@ -1,0 +1,6 @@
+# One clip per row. Times can be 83, 1:23 or 1:02:03.5. Empty cells use the command-line defaults.
+# layout: blur | crop | fit     crop_x: 0 = left, 0.5 = centre, 1 = right     zoom: enlarge video in blur/fit
+source,start,end,name,title,layout,crop_x,zoom
+https://www.youtube.com/watch?v=VIDEO_ID,12:30,13:15,open-drive,How I trade the open,blur,,
+https://www.youtube.com/watch?v=VIDEO_ID,41:05,41:50,patience,,crop,0.35,
+recordings/stream.mp4,1:02:10,1:03:00,chart-zoom,Watch this level,blur,0.5,1.5

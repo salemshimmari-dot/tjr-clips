@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tjr-clips"
+version = "0.1.0"
+description = "Turn YouTube videos into vertical 9:16 clips with burned-in captions"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["yt-dlp>=2024.1.0"]
+
+[project.optional-dependencies]
+whisper = ["faster-whisper>=1.0"]
+dev = ["pytest"]
+
+[project.scripts]
+tjr-clips = "tjr_clips.cli:main"
+
+[tool.setuptools]
+packages = ["tjr_clips"]
